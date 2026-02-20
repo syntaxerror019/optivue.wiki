@@ -20,6 +20,8 @@ sudo apt update
 sudo apt install python3-opencv libopencv-dev -y
 ```
 
+### If you are using an RPi, I recommend reading this: [Learn to install quickly on RPi](https://www.mileshilliard.com/posts/rpi-cv2/)
+
 **A USB camera** connected and recognised by your system. To verify:
 ```bash
 ls /dev/video*
@@ -43,6 +45,14 @@ pip install -r requirements.txt
 ---
 
 ## Configure
+
+Create a `.env` file in the root directory (same directory as `main.py`)  
+Put the following contents into the `.env` file, replacing the USERNAME and PASSWORD  
+These will be the credentials asked for upon opening some pages on the web interface.
+```bash
+USERNAME=your_username
+PASSWORD=your_secure_password
+```
 
 Copy the example config and open it for editing:
 
