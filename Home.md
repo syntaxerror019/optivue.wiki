@@ -1,1 +1,1 @@
-More to be added soon!
+Check out the Quick Start guide to get things set up real fast!
